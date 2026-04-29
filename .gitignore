@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# macOS
+.DS_Store
+
+# Local/generated data
+data/bronze/
+data/silver/
+data/*.DS_Store
+
+# Keep curated demo output
+!data/gold/
+!data/gold/best_movies.csv
